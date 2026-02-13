@@ -1,0 +1,9 @@
+/* View.css */
+.view-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem;
+    background: linear-gradient(135deg, #fff0f5 0%, #ffe6e6 100%);
+}

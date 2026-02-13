@@ -1,0 +1,73 @@
+/* CardView.css */
+.card-view {
+    width: 100%;
+    max-width: 400px;
+    min-height: 500px;
+    margin: 0 auto;
+    perspective: 1000px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 5px solid transparent;
+}
+
+.theme-red {
+    background: linear-gradient(135deg, #fff 0%, #ffe6e6 100%);
+    border-color: #ff4d4d;
+    color: #cc0000;
+}
+
+.theme-pink {
+    background: linear-gradient(135deg, #fff 0%, #ffe6f2 100%);
+    border-color: #ff80b3;
+    color: #cc0066;
+}
+
+.theme-dark {
+    background: linear-gradient(135deg, #2c0000 0%, #1a0000 100%);
+    border-color: #ff0000;
+    color: #ffcccc;
+}
+
+.card-inner {
+    width: 100%;
+}
+
+.card-front h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.heart-icon {
+    font-size: 5rem;
+    animation: pulse 1.5s infinite;
+}
+
+.card-content p {
+    font-size: 1.5rem;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    margin: 2rem 0;
+    font-family: 'Georgia', serif;
+    font-style: italic;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
